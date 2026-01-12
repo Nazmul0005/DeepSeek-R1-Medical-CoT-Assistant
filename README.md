@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🩺 AI Doctor 3: DeepSeek-R1 Medical Fine-Tuning
+# 🩺 AI Doctor : DeepSeek-R1 Medical Fine-Tuning
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uX6cjANPaW1kTRzXSoBAvKHx7EsNsUQH)
 [![Powered by Unsloth](https://img.shields.io/badge/Powered%20by-Unsloth-9cf)](https://github.com/unslothai/unsloth)
